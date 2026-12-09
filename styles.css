@@ -146,6 +146,24 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 .tax-must{margin:0;padding:8px 10px;background:#fff1f1;border:1px solid #f0b4b4;border-radius:8px;color:#b3211f;font-size:13px;font-weight:700;line-height:1.5}
 .tax-req{color:#b3211f;font-size:11px;text-align:left}
 .tax-form button.tax-wa:disabled{background:#b5c4bb;cursor:not-allowed}
+.tax-date-label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #555;
+  margin: 12px 0 8px;
+}
+
+.tax-date-input {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background: #fff;
+  box-sizing: border-box;
+  color: #333;
+}
 
 /* FOOTER */
 .site-footer{background:#06492e;color:#e8f3eb;padding-top:18px;margin-top:0;border-bottom:7px solid #147343}
