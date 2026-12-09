@@ -238,56 +238,33 @@
   </main>
 
   <!-- QR POPUP -->
-<div class="tax-modal" id="taxModal" aria-hidden="true">
-  <div class="tax-modal-box">
+  <div class="tax-modal" id="taxModal" aria-hidden="true">
+    <div class="tax-modal-box">
+      <button type="button" class="tax-modal-close" id="taxClose" aria-label="बंद करा">✕</button>
 
-    <button type="button" class="tax-modal-close" id="taxClose" aria-label="बंद करा">✕</button>
+      <h3 id="taxTitle"></h3>
+      <img id="taxQr" src="" alt="QR कोड">
 
-    <h3 id="taxTitle"></h3>
+      <p class="tax-must">⚠️ QR स्कॅन करून पेमेंट करा, नंतर खालची माहिती भरून सबमिट करा. हे महत्त्वाचे आहे!</p>
 
-    <img id="taxQr" src="" alt="QR कोड">
+      <form class="tax-form" id="taxForm">
+        <input type="text" id="payName" placeholder="पूर्ण नाव *" required>
+        <input type="text" id="payHouse" placeholder="घर क्रमांक / मिळकत क्रमांक *" required>
+        <input type="number" id="payAmount" placeholder="भरलेली रक्कम (₹) *" min="1" required>
 
-    <p class="tax-must">
-      ⚠️ QR स्कॅन करून पेमेंट करा, नंतर खालची माहिती भरून सबमिट करा. हे महत्त्वाचे आहे!
-    </p>
+        <div class="tax-date-wrap">
+          <label for="payDate" id="dateHint">🗓️ कर भरलेला दिनांक निवडा *</label>
+          <input type="date" id="payDate" required>
+        </div>
 
-    <form class="tax-form" id="taxForm">
+        <input type="text" id="payUtr" placeholder="UPI Transaction ID (12 अंकी) *" inputmode="numeric" pattern="[0-9]{12}" maxlength="12" title="12 अंकी UPI Transaction ID / UTR टाका" required>
 
-      <input type="text" id="payName" placeholder="पूर्ण नाव *" required>
+        <small class="tax-req">(* सर्व माहिती भरणे बंधनकारक आहे)</small>
 
-      <input type="text" id="payHouse" placeholder="घर क्रमांक / मिळकत क्रमांक *" required>
-
-      <input type="number" id="payAmount" placeholder="भरलेली रक्कम (₹) *" min="1" required>
-
-      <!-- कर भरण्याची तारीख -->
-      <div class="tax-date-wrap">
-<span id="dateHint">
-    🗓️कर भरलेली दिनांक निवडा*</span>
-  <input type="date" id="payDate" required>
-      </div>
-
-      <input
-        type="text"
-        id="payUtr"
-        placeholder="UPI Transaction ID (12 अंकी) *"
-        inputmode="numeric"
-        pattern="[0-9]{12}"
-        maxlength="12"
-        title="12 अंकी UPI Transaction ID / UTR टाका"
-        required
-      >
-
-      <small class="tax-req">
-        (* सर्व माहिती भरणे बंधनकारक आहे)
-      </small>
-
-      <button type="submit" class="tax-wa">
-        सबमिट करा व WhatsApp वर पावती पाठवा
-      </button>
-
-    </form>
+        <button type="submit" class="tax-wa">सबमिट करा व WhatsApp वर पावती पाठवा</button>
+      </form>
+    </div>
   </div>
-</div>
   <footer class="site-footer" id="contact">
     <div class="container footer-grid">
       <div class="footer-brand">
