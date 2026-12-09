@@ -117,6 +117,37 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 .map-card iframe{border:0;width:100%;flex:1;min-height:220px;display:block}
 
 /* TAX PAGE */
+
+Search within code
+ 
+‎styles.css‎
++7
+-47
+Lines changed: 7 additions & 47 deletions
+Original file line number	Diff line number	Diff line change
+@@ -117,62 +117,22 @@ html[lang="en"] .notice-list:after{content:"View all →"}
+.map-card iframe{border:0;width:100%;flex:1;min-height:220px;display:block}
+
+/* TAX PAGE */
+.tax-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:0 auto}
+.tax-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;box-shadow:0 2px 6px #173d2b12;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
+.tax-icon{font-size:26px}
+.tax-card h3{margin:0;font-size:20px;color:#171e19}
+.tax-card p{margin:0 0 10px;font-size:13px;color:var(--muted)}
+.tax-btn{margin-top:auto;border:0;background:var(--green);color:#fff;padding:8px 18px;border-radius:8px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.tax-btn:hover{background:var(--green2)}
+.tax-info h3{margin:0 0 10px;color:var(--green);font-size:18px}
+.tax-warn{text-align:center;color:#c0262d;font-size:13px;margin:14px 0 20px}
+.tax-info{max-width:900px;margin:0 auto;background:#fff8ef;border:1px solid #f3d9b5;border-left:4px solid var(--orange);border-radius:10px;padding:16px 20px}
+.tax-info h3{margin:0 0 10px;color:#d56a00;font-size:18px}
+.tax-info ul{margin:0 0 10px;padding-left:18px;font-size:13px;line-height:1.7}
+.tax-info p{margin:0;font-size:13px}.tax-modal-box{position:relative;background:#fff;border-radius:14px;padding:22px 20px 20px;max-width:340px;width:100%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}.tax-modal-box small{color:var(--muted);font-size:12px}
+.tax-wa{background:#25d366;color:#fff;padding:9px 18px;border-radius:30px;font-size:14px;font-weight:700}
+.tax-modal-box{max-height:92vh;overflow-y:auto}
+.tax-form input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:14px}
+.tax-form button.tax-wa{border:0;cursor:pointer;font-family:inherit}
+.tax-must{margin:0;padding:8px 10px;background:#fff1f1;border:1px solid #f0b4b4;border-radius:8px;color:#b3211f;font-size:13px;font-weight:700;line-height:1.5}
+
 /* TAX POPUP */
 .tax-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
 .tax-modal.open{display:flex}
