@@ -72,11 +72,7 @@
     })();
 
 /* TAX QR POPUP + WHATSAPP */
-var dateHint = document.getElementById("dateHint");
 
-dateEl.addEventListener("change", function () {
-  dateHint.style.display = dateEl.value ? "none" : "block";
-});
 (function () {
 
   var WA_NUMBER = "918806095533"; // 
@@ -185,6 +181,11 @@ dateEl.addEventListener("change", function () {
   });
 
 })();
+var dateHint = document.getElementById("dateHint");
+
+dateEl.addEventListener("change", function () {
+  dateHint.style.display = dateEl.value ? "none" : "block";
+});
     /* LANGUAGE (Google Translate) */
     function googleTranslateElementInit() {
       new google.translate.TranslateElement(
