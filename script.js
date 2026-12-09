@@ -72,6 +72,11 @@
     })();
 
 /* TAX QR POPUP + WHATSAPP */
+var dateHint = document.getElementById("dateHint");
+
+dateEl.addEventListener("change", function () {
+  dateHint.style.display = dateEl.value ? "none" : "block";
+});
 (function () {
 
   var WA_NUMBER = "918806095533"; // 
