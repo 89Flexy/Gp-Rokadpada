@@ -261,18 +261,11 @@
 
       <!-- कर भरण्याची तारीख -->
       <div class="tax-date-wrap">
-  <label for="payDate" class="tax-date-label">
-    📅 कर भरलेली दिनांक *
-  </label>
+<span id="dateHint">
+    🗓️कर भरलेली दिनांक निवडा*</span>
+  <input type="date" id="payDate" required>
+      </div>
 
-  <input
-    type="date"
-    id="payDate"
-    name="payDate"
-    required
-    class="tax-date-input"
-  >
-</div>
       <input
         type="text"
         id="payUtr"
