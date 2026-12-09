@@ -72,9 +72,8 @@
     })();
 
 /* TAX QR POPUP + WHATSAPP */
-/* TAX QR POPUP + WHATSAPP */
 (function () {
-  var WA_NUMBER = "91XXXXXXXXXX"; // yahan apna WhatsApp number likho
+  var WA_NUMBER = "918806095533"; // 
   var modal = document.getElementById("taxModal");
   var qr = document.getElementById("taxQr");
   var title = document.getElementById("taxTitle");
