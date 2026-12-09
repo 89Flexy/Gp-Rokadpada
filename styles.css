@@ -146,25 +146,38 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 .tax-must{margin:0;padding:8px 10px;background:#fff1f1;border:1px solid #f0b4b4;border-radius:8px;color:#b3211f;font-size:13px;font-weight:700;line-height:1.5}
 .tax-req{color:#b3211f;font-size:11px;text-align:left}
 .tax-form button.tax-wa:disabled{background:#b5c4bb;cursor:not-allowed}
-.tax-date-label {
-  display: block;
-  font-size: 16px;
-  font-weight: 600;
-  color: #555;
-  margin: 12px 0 8px;
+.tax-date-wrap {
+  position: relative;
+  width: 100%;
+  margin: 12px 0;
 }
 
-.tax-date-input {
+.tax-date-wrap input {
   width: 100%;
-  padding: 16px;
-  font-size: 16px;
-  border: 1px solid #ddd;
-  border-radius: 12px;
+  height: 68px;
+  padding: 15px 20px;
+  font-size: 17px;
+  color: #333;
   background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 14px;
   box-sizing: border-box;
+}
+
+.tax-date-wrap span {
+  position: absolute;
+  left: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 17px;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.tax-date-wrap input:valid {
   color: #333;
 }
-
 /* FOOTER */
 .site-footer{background:#06492e;color:#e8f3eb;padding-top:18px;margin-top:0;border-bottom:7px solid #147343}
 .footer-grid{display:grid;grid-template-columns:1.2fr .8fr 1.2fr;gap:22px;padding-bottom:15px;align-items:start}
