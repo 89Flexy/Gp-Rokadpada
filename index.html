@@ -260,7 +260,17 @@
       <input type="number" id="payAmount" placeholder="भरलेली रक्कम (₹) *" min="1" required>
 
       <!-- कर भरण्याची तारीख -->
-      <input type="date" id="payDate" required title="कर भरल्याची तारीख">
+      <label for="payDate" class="tax-date-label">
+  कर भरलेली दिनांक *
+</label>
+
+<input
+  type="date"
+  id="payDate"
+  required
+  title="कर भरलेली दिनांक"
+  class="tax-date-input"
+>
 
       <input
         type="text"
