@@ -117,62 +117,22 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 .map-card iframe{border:0;width:100%;flex:1;min-height:220px;display:block}
 
 /* TAX PAGE */
-.tax-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:0 auto}
-.tax-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;box-shadow:0 2px 6px #173d2b12;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-.tax-icon{font-size:26px}
-.tax-card h3{margin:0;font-size:20px;color:#171e19}
-.tax-card p{margin:0 0 10px;font-size:13px;color:var(--muted)}
-.tax-btn{margin-top:auto;border:0;background:var(--green);color:#fff;padding:8px 18px;border-radius:8px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer}
-.tax-btn:hover{background:var(--green2)}
-.tax-info h3{margin:0 0 10px;color:var(--green);font-size:18px}
-.tax-warn{text-align:center;color:#c0262d;font-size:13px;margin:14px 0 20px}
-.tax-info{max-width:900px;margin:0 auto;background:#fff8ef;border:1px solid #f3d9b5;border-left:4px solid var(--orange);border-radius:10px;padding:16px 20px}
-.tax-info h3{margin:0 0 10px;color:#d56a00;font-size:18px}
-.tax-info ul{margin:0 0 10px;padding-left:18px;font-size:13px;line-height:1.7}
-.tax-info p{margin:0;font-size:13px}
+/* TAX POPUP */
 .tax-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
 .tax-modal.open{display:flex}
-.tax-modal-box{position:relative;background:#fff;border-radius:14px;padding:22px 20px 20px;max-width:340px;width:100%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+.tax-modal-box{position:relative;background:#fff;border-radius:14px;padding:22px 20px 20px;max-width:360px;width:100%;max-height:92vh;overflow-y:auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
 .tax-modal-box h3{margin:0;color:var(--green);font-size:20px}
 .tax-modal-box img{width:100%;max-width:240px;aspect-ratio:1;object-fit:contain;border:1px solid var(--line);border-radius:10px;padding:8px}
-.tax-modal-box small{color:var(--muted);font-size:12px}
 .tax-modal-close{position:absolute;top:8px;right:10px;border:0;background:transparent;font-size:22px;cursor:pointer;color:#333}
-.tax-wa{background:#25d366;color:#fff;padding:9px 18px;border-radius:30px;font-size:14px;font-weight:700}
-.tax-modal-box{max-height:92vh;overflow-y:auto}
-.tax-form{width:100%;display:flex;flex-direction:column;gap:8px;margin-top:4px}
-.tax-form input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:14px}
-.tax-form input:focus{outline:2px solid var(--green2);border-color:transparent}
-.tax-form button.tax-wa{border:0;cursor:pointer;font-family:inherit}
 .tax-must{margin:0;padding:8px 10px;background:#fff1f1;border:1px solid #f0b4b4;border-radius:8px;color:#b3211f;font-size:13px;font-weight:700;line-height:1.5}
+.tax-form{width:100%;display:flex;flex-direction:column;gap:8px;margin-top:4px}
+.tax-form input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:14px;background:#fff}
+.tax-form input:focus{outline:2px solid var(--green2);border-color:transparent}
+.tax-date-wrap{display:flex;flex-direction:column;gap:4px;text-align:left}
+.tax-date-wrap label{font-size:12px;font-weight:700;color:var(--green)}
 .tax-req{color:#b3211f;font-size:11px;text-align:left}
+.tax-wa{background:#25d366;color:#fff;padding:10px 18px;border-radius:30px;font-size:14px;font-weight:700;border:0;cursor:pointer;font-family:inherit}
 .tax-form button.tax-wa:disabled{background:#b5c4bb;cursor:not-allowed}
-.tax-date-wrap {
-  width: 100%;
-  margin: 15px 0;
-}
-
-.tax-date-label {
-  display: block;
-  font-size: 17px;
-  font-weight: 600;
-  color: #555;
-  margin-bottom: 10px;
-}
-
-.tax-date-input {
-  display: block;
-  width: 100%;
-  height: 65px;
-  padding: 12px 16px;
-  font-size: 17px;
-  color: #333;
-  background: #fff;
-  border: 1px solid #ddd;
-  border-radius: 14px;
-  box-sizing: border-box;
-  appearance: auto;
-  -webkit-appearance: auto;
-}
 /* FOOTER */
 .site-footer{background:#06492e;color:#e8f3eb;padding-top:18px;margin-top:0;border-bottom:7px solid #147343}
 .footer-grid{display:grid;grid-template-columns:1.2fr .8fr 1.2fr;gap:22px;padding-bottom:15px;align-items:start}
