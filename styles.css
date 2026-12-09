@@ -116,6 +116,315 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 .map-head{background:var(--green);color:#fff;font-weight:800;font-size:17px;padding:7px 15px}
 .map-card iframe{border:0;width:100%;flex:1;min-height:220px;display:block}
 
+/* CERTIFICATE SECTION */
+
+.certificate-section {
+    padding: 30px 0 40px;
+    min-height: 500px;
+    background: #ffffff;
+}
+
+/* TOP MAIN HEADING - GREEN */
+
+.certificate-heading {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.certificate-heading span {
+    color: #075333;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.certificate-heading h2 {
+    color: #075333;
+    font-size: 28px;
+    font-weight: 800;
+    margin: 5px 0;
+}
+
+.certificate-heading p {
+    color: #222222;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* CERTIFICATE GRID */
+
+.certificate-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+/* CERTIFICATE CARDS */
+
+.certificate-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 190px;
+    padding: 18px 16px;
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 13px;
+    box-shadow: 0 2px 8px #0000000c;
+    transition: 0.25s ease;
+}
+
+.certificate-card:hover {
+    transform: translateY(-3px);
+    border-color: #16834c;
+    box-shadow: 0 6px 15px #00000012;
+}
+
+/* ICON */
+
+.certificate-icon {
+    display: grid;
+    place-items: center;
+    width: 43px;
+    height: 43px;
+    margin-bottom: 10px;
+    background: #f0f5f1;
+    border-radius: 11px;
+    font-size: 25px;
+}
+
+/* CARD TEXT - BLACK */
+
+.certificate-card h3 {
+    color: #222222;
+    font-size: 15px;
+    font-weight: 800;
+    margin: 0 0 7px;
+}
+
+.certificate-card p {
+    color: #222222;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 0 0 14px;
+}
+
+/* BUTTON - GREEN */
+
+.certificate-btn {
+    align-self: flex-end;
+    margin-top: auto;
+    padding: 8px 17px;
+    background: #075333;
+    color: #ffffff;
+    border: 0;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.certificate-btn:hover {
+    background: #16834c;
+}
+
+/* IMPORTANT NOTE - ORANGE */
+
+.certificate-note {
+    margin-top: 22px;
+    padding: 15px 18px;
+    background: #fff8ef;
+    border: 1px solid #f3d9b5;
+    border-left: 4px solid #e58a22;
+    border-radius: 9px;
+}
+
+.certificate-note strong {
+    color: #222222;
+    font-size: 14px;
+}
+
+.certificate-note p {
+    color: #222222;
+    font-size: 12px;
+    line-height: 1.7;
+    margin: 5px 0 0;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 760px) {
+    .certificate-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .certificate-card {
+        min-height: 185px;
+        padding: 13px 10px;
+    }
+
+    .certificate-card h3 {
+        font-size: 12px;
+    }
+
+    .certificate-card p {
+        font-size: 10px;
+    }
+
+    .certificate-btn {
+        padding: 7px 11px;
+        font-size: 10px;
+    }
+
+    .certificate-heading h2 {
+        font-size: 23px;
+    }
+}
+
+@media (max-width: 390px) {
+    .certificate-grid {
+        gap: 8px;
+    }
+}
+
+/* PREMIUM CERTIFICATE POPUP */
+
+.certificate-modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(10, 25, 16, 0.65);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+    padding: 18px;
+}
+.certificate-modal.open {
+    display: flex;
+}
+.certificate-modal-box {
+    background: #ffffff;
+    width: 100%;
+    max-width: 420px;
+    max-height: 82vh;
+    overflow-y: auto;
+    border-radius: 18px;
+    padding: 25px 22px;
+    position: relative;
+    box-shadow: 0 18px 55px rgba(0,0,0,0.20);
+    animation: certificatePopup .25s ease;
+}
+@keyframes certificatePopup {
+    from {
+        opacity: 0;
+        transform: translateY(15px) scale(.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+.certificate-modal-box h2 {
+    color: #075333;
+    font-size: 21px;
+    font-weight: 800;
+    margin: 0 40px 8px 0;
+    line-height: 1.5;
+}
+
+.certificate-modal-box > p {
+    color: #718078;
+    font-size: 13px;
+    margin: 0 0 17px;
+}
+
+.certificate-modal-box h2::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    background: #16834c;
+    border-radius: 5px;
+    margin-top: 9px;
+}
+
+.certificate-close {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    border: none;
+    background: #eaf5ee;
+    color: #075333;
+    font-size: 19px;
+    font-weight: 700;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.certificate-close:hover {
+    background: #075333;
+    color: #fff;
+    transform: rotate(90deg);
+}
+
+
+
+.certificate-doc-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    text-align: left;
+}
+
+.certificate-doc-list li {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 12px 10px;
+    border-bottom: 1px solid #edf1ee;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.6;
+    color: #111111;
+    text-align: left;
+}
+
+.certificate-doc-list li .doc-bullet {
+    color: #dc2626;
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1.6;
+    flex-shrink: 0;
+}
+
+.certificate-modal-box {
+    text-align: left;
+}
+
+
+
+@media(max-width:390px) {
+    .certificate-modal-box {
+        padding: 21px 16px;
+        border-radius: 15px;
+    }
+
+    .certificate-modal-box h2 {
+        font-size: 18px;
+    }
+
+    .certificate-doc-list li {
+        font-size: 13px;
+    }
+}
+
 /* TAX PAGE */
 .tax-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:0 auto}
 .tax-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;box-shadow:0 2px 6px #173d2b12;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
