@@ -235,9 +235,158 @@
         </div>
       </section>
     </div>
+    
+<!-- CERTIFICATE VIEW -->
 
+<div id="certificateView" hidden>
+<section class="certificate-section container">
+  <div class="certificate-heading">
+    <h2>दाखले आणि प्रमाणपत्रे</h2>
+    <p>आवश्यक असलेले दाखले आणि प्रमाणपत्रे येथे मिळवा</p>
+  </div>
+  
+<div class="certificate-grid">
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#16834c;background:#e4f4e9;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 21s-8-4.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6.5-8 11-8 11Z"/>
+        <path d="M12 8v7m-3.5-3.5h7"/>
+      </svg>
+    </div>
+    <h3>जन्म प्रमाणपत्र</h3>
+    <p>मुलांचा जन्म नोंदणी आणि जन्माचा दाखला मिळविण्यासाठी आवश्यक कागदपत्रांची माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('जन्म प्रमाणपत्र')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#d45b50;background:#fff0ed;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="5" y="3" width="14" height="18" rx="2"/>
+        <path d="M9 8h6m-6 4h6m-6 4h3"/>
+        <path d="m16 16 3 3"/>
+      </svg>
+    </div>
+    <h3>मृत्यू प्रमाणपत्र</h3>
+    <p>मृत्यूची अधिकृत नोंदणी आणि प्रमाणपत्र मिळविण्याबाबत माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('मृत्यू प्रमाणपत्र')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#9b55c9;background:#f3e9fb;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="8" cy="8" r="4"/>
+        <circle cx="16" cy="8" r="4"/>
+        <path d="M5 12c-2 2-2 5-2 7h18c0-2 0-5-2-7"/>
+        <path d="m9 17 2 2 4-4"/>
+      </svg>
+    </div>
+    <h3>विवाह प्रमाणपत्र</h3>
+    <p>विवाह नोंदणी आणि विवाह प्रमाणपत्र मिळविण्याबाबत माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('विवाह प्रमाणपत्र')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#4389b9;background:#e7f3fb;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="m3 10 9-7 9 7"/>
+        <path d="M5 9v11h14V9"/>
+        <path d="M9 20v-6h6v6"/>
+      </svg>
+    </div>
+    <h3>अधिवास प्रमाणपत्र</h3>
+    <p>महाराष्ट्राचे नागरिकत्व किंवा अधिवास सिद्ध करण्यासाठी आवश्यक माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('अधिवास प्रमाणपत्र')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#8b64bb;background:#f0eafa;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="9" cy="8" r="3"/>
+        <circle cx="17" cy="9" r="2.5"/>
+        <path d="M3 20c0-4 2-6 6-6s6 2 6 6"/>
+        <path d="M15 14c3 0 5 2 5 5"/>
+      </svg>
+    </div>
+    <h3>नॉन-क्रिमिलियर प्रमाणपत्र</h3>
+    <p>आरक्षणाचा लाभ घेण्यासाठी आवश्यक नॉन-क्रिमिलियर प्रमाणपत्राबाबत माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('नॉन-क्रिमिलियर प्रमाणपत्र')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#d18b27;background:#fff4df;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5" width="18" height="14" rx="2"/>
+        <path d="M7 9h10m-10 4h4"/>
+        <path d="M16 16c1.5-1 3-1 3-2.5a1.5 1.5 0 0 0-3 0"/>
+      </svg>
+    </div>
+    <h3>उत्पन्नाचा दाखला</h3>
+    <p>कुटुंबाच्या वार्षिक उत्पन्नाची माहिती देणारा दाखला मिळविण्यासाठी माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('उत्पन्नाचा दाखला')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#b17b35;background:#fff1df;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M3 20h18M4 20V8l8-5 8 5v12"/>
+        <path d="M8 12h8m-8 4h8"/>
+        <path d="M12 3v17"/>
+      </svg>
+    </div>
+    <h3>7/12 उतारा व मिळकत प्रमाणपत्र</h3>
+    <p>जमीन आणि मिळकतीशी संबंधित आवश्यक कागदपत्रांची माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('7/12 उतारा व मिळकत प्रमाणपत्र')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#438f9a;background:#e4f5f5;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="8" r="4"/>
+        <path d="M5 21c0-4 3-7 7-7s7 3 7 7"/>
+        <path d="M9 8h.01M15 8h.01"/>
+      </svg>
+    </div>
+    <h3>ज्येष्ठ नागरिक प्रमाणपत्र</h3>
+    <p>ज्येष्ठ नागरिकांसाठी आवश्यक प्रमाणपत्र व अर्ज प्रक्रियेची माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('ज्येष्ठ नागरिक प्रमाणपत्र')">माहिती</button>
+  </article>
+
+  <article class="certificate-card">
+    <div class="certificate-icon" style="color:#b28a45;background:#fbf2df;">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 5h16v15H4z"/>
+        <path d="M4 9h16M9 5v15"/>
+        <path d="M12 13h5m-5 3h5"/>
+      </svg>
+    </div>
+    <h3>रेशन कार्ड</h3>
+    <p>रेशन कार्ड नवीन काढणे, दुरुस्ती आणि संबंधित सेवांची माहिती.</p>
+    <button class="certificate-btn" onclick="openCertificate('रेशन कार्ड')">माहिती</button>
+  </article>
+</div>
+
+</section>
+</div>
+    
   </main>
+<!--  DOCUMENT POPUP -->
 
+<div class="certificate-modal" id="certificateModal">
+    <div class="certificate-modal-box">
+
+        <button class="certificate-close"
+                onclick="closeCertificate()"
+                aria-label="Close">
+            ✕
+        </button>
+
+        <h2 id="certificateTitle">प्रमाणपत्र</h2>
+        <p>या दाखल्यासाठी आवश्यक कागदपत्रे:</p>
+        <ul class="certificate-doc-list" id="certificateDocuments">
+        </ul>
+    </div>
+</div>
+  
   <!-- QR POPUP -->
   <div class="tax-modal" id="taxModal" aria-hidden="true">
     <div class="tax-modal-box">
