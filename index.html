@@ -5,13 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="ग्रामपंचायत रोकडपाडा — ग्रामपंचायतीच्या सेवा, योजना, सूचना आणि गावाची माहिती.">
   <title>ग्रामपंचायत रोकडपाडा | अधिकृत संकेतस्थळ</title>
-  <meta property="og:image" content="Logo.jpg">
-  <meta property="og:image:alt" content="ग्रामपंचायत रोकडपाडा">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+   <link rel="stylesheet" href="styles.css">
+  
 </head>
 <body>
   <a class="skip-link" href="#main">मुख्य मजकुराकडे जा</a>
@@ -44,173 +42,102 @@
   </header>
 
   <main id="main">
-    </div>
 
-<div id="taxView" hidden>
-      <section class="section container">
-      <div class="section-heading">
-        <h2>कर भरा</h2>
-        <p>ग्रामपंचायतीचे कर सहज आणि सुरक्षितपणे ऑनलाइन भरा</p>
-      </div>
-
-      <div class="tax-grid">
-        <article class="tax-card">
-          <span class="tax-icon">🏠</span>
-          <h3>घरपट्टी</h3>
-          <p>आपल्या मिळकतीवरील घरपट्टी ऑनलाइन भरा. आपली पावती त्वरित मिळवा.</p>
-          <button type="button" class="tax-btn" data-qr="images/qr-gharpatti.png" data-title="घरपट्टी">कर भरा</button>
-        </article>
-        <article class="tax-card">
-          <span class="tax-icon">💧</span>
-          <h3>पाणीपट्टी</h3>
-          <p>पाणी वापरावरील आपली देयके ऑनलाइन भरा. सुलभ आणि वेगवान प्रक्रिया.</p>
-          <button type="button" class="tax-btn" data-qr="images/qr-panipatti.png" data-title="पाणीपट्टी">कर भरा</button>
-        </article>
-      </div>
-
-      <p class="tax-warn">(*कर भरल्यावर, कर भरल्याचा स्क्रीनशॉट WhatsApp वर शेअर करणे बंधनकारक आहे)</p>
-
-      <div class="tax-info">
-        <h3>तुमचा कर भरा, फक्त एका स्कॅनमध्ये!</h3>
-        <ul>
-          <li><strong>स्कॅन करा:</strong> तुमच्या आवडीच्या UPI ॲप्लिकेशनने (उदा. PhonePe, Google Pay, Amazon Pay) वरील QR कोड स्कॅन करा.</li>
-          <li><strong>रक्कम भरा:</strong> कराची योग्य रक्कम भरा आणि तुमचा UPI PIN टाकून पेमेंट पूर्ण करा.</li>
-          <li><strong>पावती शेअर करा:</strong> पेमेंट यशस्वी झाल्यानंतर, QR कोडच्या पॉपअपवरच्या उजव्या कोपऱ्यातील क्रॉस (X) चिन्हावर क्लिक करा. तुम्हाला WhatsApp वर शेअर करण्याचा पर्याय लगेच मिळेल.</li>
-          <li><strong>महत्वाचे:</strong> मिळालेली पावती त्वरित WhatsApp वर शेअर करा. ही पावती पाठवणे बंधनकारक आहे, जेणेकरून तुमच्या खात्यात रक्कम त्वरित जमा होईल!</li>
-        </ul>
-        <p>टीप: वरील पद्धतीने कर भरताना काही अडचण आल्यास, कृपया त्वरित ग्रामपंचायत कार्यालयाशी संपर्क साधा.</p>
-      </div>
-    </section>
-
-    <div class="tax-modal" id="taxModal" aria-hidden="true">
-      <div class="tax-modal-box">
-        <button type="button" class="tax-modal-close" id="taxClose" aria-label="बंद करा">✕</button>
-        <h3 id="taxTitle"></h3>
-        <img id="taxQr" src="" alt="QR कोड">
-        <small>QR कोड स्कॅन करा</small>
-        <a class="tax-wa" id="taxWa" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">पावती WhatsApp वर शेअर करा</a>
-      </div>
-    </div>
-  <style>
-    /* TAX PAGE */
-.tax-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:0 auto}
-.tax-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;box-shadow:0 2px 6px #173d2b12;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-.tax-icon{font-size:26px}
-.tax-card h3{margin:0;font-size:20px;color:#171e19}
-.tax-card p{margin:0 0 10px;font-size:13px;color:var(--muted)}
-.tax-btn{margin-top:auto;border:0;background:var(--orange);color:#fff;padding:8px 18px;border-radius:8px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer}
-.tax-btn:hover{opacity:.9}
-.tax-warn{text-align:center;color:#c0262d;font-size:13px;margin:14px 0 20px}
-.tax-info{max-width:900px;margin:0 auto;background:#fff8ef;border:1px solid #f3d9b5;border-left:4px solid var(--orange);border-radius:10px;padding:16px 20px}
-.tax-info h3{margin:0 0 10px;color:#d56a00;font-size:18px}
-.tax-info ul{margin:0 0 10px;padding-left:18px;font-size:13px;line-height:1.7}
-.tax-info p{margin:0;font-size:13px}
-.tax-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
-.tax-modal.open{display:flex}
-.tax-modal-box{position:relative;background:#fff;border-radius:14px;padding:22px 20px 20px;max-width:340px;width:100%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
-.tax-modal-box h3{margin:0;color:var(--green);font-size:20px}
-.tax-modal-box img{width:100%;max-width:240px;aspect-ratio:1;object-fit:contain;border:1px solid var(--line);border-radius:10px;padding:8px}
-.tax-modal-box small{color:var(--muted);font-size:12px}
-.tax-modal-close{position:absolute;top:8px;right:10px;border:0;background:transparent;font-size:22px;cursor:pointer;color:#333}
-.tax-wa{background:#25d366;color:#fff;padding:9px 18px;border-radius:30px;font-size:14px;font-weight:700}
-@media(max-width:760px){.tax-grid{grid-template-columns:1fr}}
-  </style>
-</div>
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <span class="eyebrow">आपले गाव • आपली जबाबदारी</span>
-          <h1><span>आपल्या गावाचा विकास,</span><em>आपल्या सर्वांचा विश्वास</em></h1>
-          <p>ग्रामपंचायतीच्या सेवा, योजना आणि महत्त्वाची माहिती आता एका क्लिकवर.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#services">ऑनलाइन सेवा पहा →</a>
-            <a class="btn btn-outline" href="#about">गावाची माहिती</a>
+    <!-- HOME VIEW -->
+    <div id="homeView">
+      <section class="hero" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">आपले गाव • आपली जबाबदारी</span>
+            <h1><span>आपल्या गावाचा विकास,</span><em>आपल्या सर्वांचा विश्वास</em></h1>
+            <p>ग्रामपंचायतीच्या सेवा, योजना आणि महत्त्वाची माहिती आता एका क्लिकवर.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#services">ऑनलाइन सेवा पहा →</a>
+              <a class="btn btn-outline" href="#about">गावाची माहिती</a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="Rokadpada village photo slideshow">
+            <div class="slide active"><img src="Rokadpada-image89.jpg" alt="Rokadpada village view"></div>
+            <div class="slide"><img src="Rokadpada-image1.jpg" alt="Rokadpada village image"></div>
+            <div class="slide"><img src="Rokadpada-image2.jpg" alt="Rokadpada village image"></div>
+            <div class="slide"><img src="Rokadpada-image.jpg" alt="Rokadpada village image"></div>
+            <div class="slide"><img src="Rokadpada-image3.jpg" alt="Rokadpada village image"></div>
+            <div class="slide"><img src="Rokadpada-image4.jpg" alt="Rokadpada village image"></div>
+            <div class="slide"><img src="Rokadpada-image5.jpg" alt="Rokadpada village image"></div>
+            <div class="slide"><img src="Rokadpada-image6.jpg" alt="Rokadpada village image"></div>
+            <div class="slide"><img src="Rokadpada-image7.jpg" alt="Rokadpada village image"></div>
+            <div class="slider-dots"></div>
           </div>
         </div>
-        <div class="hero-visual" aria-label="Rokadpada village photo slideshow">
-          <div class="slide active"><img src="Rokadpada-image89.jpg" alt="Rokadpada village view"></div>
-          <div class="slide"><img src="Rokadpada-image1.jpg" alt="Rokadpada village image"></div>
-          <div class="slide"><img src="Rokadpada-image2.jpg" alt="Rokadpada village image"></div>
-          <div class="slide"><img src="Rokadpada-image.jpg" alt="Rokadpada village image"></div>
-          <div class="slide"><img src="Rokadpada-image3.jpg" alt="Rokadpada village image"></div>
-          <div class="slide"><img src="Rokadpada-image4.jpg" alt="Rokadpada village image"></div>
-          <div class="slide"><img src="Rokadpada-image5.jpg" alt="Rokadpada village image"></div>
-          <div class="slide"><img src="Rokadpada-image6.jpg" alt="Rokadpada village image"></div>
-          <div class="slide"><img src="Rokadpada-image7.jpg" alt="Rokadpada village image"></div>
-          <div class="slider-dots"></div>
+      </section>
+
+      <section class="stats container" aria-label="गावाची ठळक माहिती">
+        <article class="stat">
+          <span class="stat-icon green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="8" r="3.5"/>
+              <path d="M2.5 20v-1.5a6.5 6.5 0 0 1 13 0V20z"/>
+              <path d="M16 5.5a3.5 3.5 0 0 1 0 6.8M18 15a5 5 0 0 1 3.5 4.5V20"/>
+            </svg>
+          </span>
+          <div><small>एकूण लोकसंख्या</small><strong>8989</strong></div>
+        </article>
+        <article class="stat">
+          <span class="stat-icon blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m3 10 9-7 9 7"/>
+              <path d="M5 9v11h14V9M9 20v-7h6v7"/>
+              <path d="M3 20h18"/>
+            </svg>
+          </span>
+          <div><small>कुटुंबांची संख्या</small><strong>8989</strong></div>
+        </article>
+        <article class="stat">
+          <span class="stat-icon orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="10" cy="14" r="6"/>
+              <path d="M14.5 9.5 21 3"/>
+              <path d="M15 3h6v6"/>
+            </svg>
+          </span>
+          <div><small>पुरुष</small><strong>89</strong></div>
+        </article>
+        <article class="stat">
+          <span class="stat-icon purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"/>
+              <path d="M12 14v8"/>
+              <path d="M9 19h6"/>
+            </svg>
+          </span>
+          <div><small>महिला</small><strong>89</strong></div>
+        </article>
+      </section>
+
+      <section class="section container" id="services">
+        <div class="section-heading">
+          <span class="eyebrow">नागरिकांसाठी सुविधा</span>
+          <h2>नागरिक सेवा</h2>
+          <p>महत्त्वाच्या सेवांपर्यंत जलद आणि सोपा प्रवेश.</p>
         </div>
-      </div>
-    </section>
+        <div class="service-grid">
+          <a class="service-card tint-green" href="#contact"><span class="service-icon">▤</span><strong>दाखले व प्रमाणपत्रे</strong><b>माहिती पहा ↗</b></a>
+          <a class="service-card tint-blue" href="#kar-bhara"><span class="service-icon">◈</span><strong>कर भरणा</strong><b>माहिती पहा ↗</b></a>
+          <a class="service-card tint-cyan" href="#contact"><span class="service-icon">◉</span><strong>पाणीपुरवठा</strong><b>माहिती पहा ↗</b></a>
+          <a class="service-card tint-orange" href="#contact"><span class="service-icon">☏</span><strong>तक्रार नोंदणी</strong><b>माहिती पहा ↗</b></a>
+          <a class="service-card tint-purple" href="#schemes"><span class="service-icon">⌂</span><strong>शासकीय योजना</strong><b>माहिती पहा ↗</b></a>
+          <a class="service-card tint-pink" href="#contact"><span class="service-icon">♡</span><strong>जन्म-मृत्यू नोंद</strong><b>माहिती पहा ↗</b></a>
+        </div>
+      </section>
 
-    <section class="stats container" aria-label="गावाची ठळक माहिती">
-      <article class="stat">
-        <span class="stat-icon green">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="9" cy="8" r="3.5"/>
-            <path d="M2.5 20v-1.5a6.5 6.5 0 0 1 13 0V20z"/>
-            <path d="M16 5.5a3.5 3.5 0 0 1 0 6.8M18 15a5 5 0 0 1 3.5 4.5V20"/>
-          </svg>
-        </span>
-        <div><small>एकूण लोकसंख्या</small><strong>8989</strong></div>
-      </article>
-
-      <article class="stat">
-        <span class="stat-icon blue">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m3 10 9-7 9 7"/>
-            <path d="M5 9v11h14V9M9 20v-7h6v7"/>
-            <path d="M3 20h18"/>
-          </svg>
-        </span>
-        <div><small>कुटुंबांची संख्या</small><strong>8989</strong></div>
-      </article>
-
-      <article class="stat">
-        <span class="stat-icon orange">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="10" cy="14" r="6"/>
-            <path d="M14.5 9.5 21 3"/>
-            <path d="M15 3h6v6"/>
-          </svg>
-        </span>
-        <div><small>पुरुष</small><strong>89</strong></div>
-      </article>
-
-      <article class="stat">
-        <span class="stat-icon purple">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="8" r="6"/>
-            <path d="M12 14v8"/>
-            <path d="M9 19h6"/>
-          </svg>
-        </span>
-        <div><small>महिला</small><strong>89</strong></div>
-      </article>
-    </section>
-
-    <section class="section container" id="services">
-      <div class="section-heading">
-        <span class="eyebrow">नागरिकांसाठी सुविधा</span>
-        <h2>नागरिक सेवा</h2>
-        <p>महत्त्वाच्या सेवांपर्यंत जलद आणि सोपा प्रवेश.</p>
-      </div>
-      <div class="service-grid">
-        <a class="service-card tint-green" href="#contact"><span class="service-icon">▤</span><strong>दाखले व प्रमाणपत्रे</strong><b>माहिती पहा ↗</b></a>
-        <a class="service-card tint-blue" href="#Paytax"><span class="service-icon">◈</span><strong>कर भरणा</strong><b>माहिती पहा ↗</b></a> 
-        <a class="service-card tint-cyan" href="#contact"><span class="service-icon">◉</span><strong>पाणीपुरवठा</strong><b>माहिती पहा ↗</b></a>
-        <a class="service-card tint-orange" href="#contact"><span class="service-icon">☏</span><strong>तक्रार नोंदणी</strong><b>माहिती पहा ↗</b></a>
-        <a class="service-card tint-purple" href="#schemes"><span class="service-icon">⌂</span><strong>शासकीय योजना</strong><b>माहिती पहा ↗</b></a>
-        <a class="service-card tint-pink" href="#contact"><span class="service-icon">♡</span><strong>जन्म-मृत्यू नोंद</strong><b>माहिती पहा ↗</b></a>
-      </div>
-    </section>
-    <section class="section container" id="officials">
-      <div class="section-heading">
-        <span class="eyebrow">आपले प्रतिनिधी</span>
-        <h2>ग्रामपंचायत पदाधिकारी</h2>
-        <p>ग्रामपंचायत रोकडपाडा चे पदाधिकारी व सदस्य.</p>
-      </div>
-      <div class="official-grid">
-        <article class="official-card">
+      <section class="section container" id="officials">
+        <div class="section-heading">
+          <span class="eyebrow">आपले प्रतिनिधी</span>
+          <h2>ग्रामपंचायत पदाधिकारी</h2>
+          <p>ग्रामपंचायत रोकडपाडा चे पदाधिकारी व सदस्य.</p>
+        </div>
+        <div class="official-grid">
+       <article class="official-card">
           <img src="Sarpanch.jpg" alt="सरपंच">
           <strong>अनिता राजेंद्र पवार</strong>
           <small>सरपंच</small>
@@ -245,52 +172,88 @@
           <strong>_</strong>
           <small>शिपाई</small>
         </article>
-      </div>
-    </section>
-    <section class="section soft-section" id="notices">
-      <div class="container notice-layout">
-        <div><span class="eyebrow">ताज्या घडामोडी</span><h2>महत्त्वाच्या सूचना</h2></div>
+        </div>
+      </section>
 
-        <div class="notice-list">
-          <article class="notice"><span class="notice-tag">UPDATE</span><div><strong>नवीन सूचना येथे जोडा</strong><small>प्रकाशन तारीख येथे</small></div><span class="notice-arrow">↗</span></article>
-          <article class="notice"><span class="notice-tag">INFO</span><div><strong>ग्रामसभेची तारीख व अजेंडा येथे द्या</strong><small>प्रकाशन तारीख येथे</small></div><span class="notice-arrow">↗</span></article>
-          <article class="notice"><span class="notice-tag">NEWS</span><div><strong>विकासकामांची सद्यस्थिती येथे द्या</strong><small>प्रकाशन तारीख येथे</small></div><span class="notice-arrow">↗</span></article>
+      <section class="section soft-section" id="notices">
+        <div class="container notice-layout">
+          <div><span class="eyebrow">ताज्या घडामोडी</span><h2>महत्त्वाच्या सूचना</h2></div>
+
+          <div class="notice-list">
+            <article class="notice"><span class="notice-tag">UPDATE</span><div><strong>नवीन सूचना येथे जोडा</strong><small>प्रकाशन तारीख येथे</small></div><span class="notice-arrow">↗</span></article>
+            <article class="notice"><span class="notice-tag">INFO</span><div><strong>ग्रामसभेची तारीख व अजेंडा येथे द्या</strong><small>प्रकाशन तारीख येथे</small></div><span class="notice-arrow">↗</span></article>
+            <article class="notice"><span class="notice-tag">NEWS</span><div><strong>विकासकामांची सद्यस्थिती येथे द्या</strong><small>प्रकाशन तारीख येथे</small></div><span class="notice-arrow">↗</span></article>
+          </div>
+
+          <div class="map-card">
+            <div class="map-head">📍 रोकडपाडा नकाशा</div>
+            <iframe
+              src="https://www.google.com/maps?q=Rokadpada,Maharashtra&output=embed"
+              loading="lazy" allowfullscreen
+              referrerpolicy="no-referrer-when-downgrade"
+              title="रोकडपाडा नकाशा"></iframe>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- TAX VIEW -->
+    <div id="taxView" hidden>
+      <section class="section container">
+        <div class="section-heading">
+          <h2>कर भरा</h2>
+          <p>ग्रामपंचायतीचे कर सहज आणि सुरक्षितपणे ऑनलाइन भरा</p>
         </div>
 
-        <div class="map-card">
-          <div class="map-head">📍 रोकडपाडा नकाशा</div>
-          <iframe
-            src="https://www.google.com/maps?q=Rokadpada,Maharashtra&output=embed"
-            loading="lazy" allowfullscreen
-            referrerpolicy="no-referrer-when-downgrade"
-            title="रोकडपाडा नकाशा"></iframe>
+        <div class="tax-grid">
+          <article class="tax-card">
+            <span class="tax-icon">🏠</span>
+            <h3>घरपट्टी</h3>
+            <p>आपल्या मिळकतीवरील घरपट्टी ऑनलाइन भरा. आपली पावती त्वरित मिळवा.</p>
+            <button type="button" class="tax-btn" data-qr="qr-gharpatti.png" data-title="घरपट्टी">कर भरा</button>
+          </article>
+          <article class="tax-card">
+            <span class="tax-icon">💧</span>
+            <h3>पाणीपट्टी</h3>
+            <p>पाणी वापरावरील आपली देयके ऑनलाइन भरा. सुलभ आणि वेगवान प्रक्रिया.</p>
+            <button type="button" class="tax-btn" data-qr="qr-panipatti.png" data-title="पाणीपट्टी">कर भरा</button>
+          </article>
         </div>
-      </div>
-    </section>
-        <section class="section container" id="gallery">
-      <div class="section-heading">
-        <span class="eyebrow">आठवणी</span>
-        <h2>फोटो गॅलरी</h2>
-        <p>रोकडपाडा गावातील विकासकामे आणि कार्यक्रमांचे फोटो.</p>
-      </div>
-            <div class="gallery-grid">
-        <img src="gallery.jpg" alt="गावाचा फोटो 1" loading="lazy">
-        <img src="gallery1.jpg" alt="गावाचा फोटो 2" loading="lazy">
-        <img class="extra" src="gallery2.jpg" alt="गावाचा फोटो 3" loading="lazy">
-        <img class="extra" src="gallery3.jpg" alt="गावाचा फोटो 4" loading="lazy">
-      </div>
-      <div class="gallery-more"><button type="button" id="galleryMore">अधिक फोटो पहा ↓</button>
-      </div>
-        </section>
+
+        <p class="tax-warn">(*कर भरल्यावर, कर भरल्याचा स्क्रीनशॉट WhatsApp वर शेअर करणे बंधनकारक आहे)</p>
+
+        <div class="tax-info">
+          <h3>तुमचा कर भरा, फक्त एका स्कॅनमध्ये!</h3>
+          <ul>
+            <li><strong>स्कॅन करा:</strong> तुमच्या आवडीच्या UPI ॲप्लिकेशनने (उदा. PhonePe, Google Pay, Amazon Pay) वरील QR कोड स्कॅन करा.</li>
+            <li><strong>रक्कम भरा:</strong> कराची योग्य रक्कम भरा आणि तुमचा UPI PIN टाकून पेमेंट पूर्ण करा.</li>
+            <li><strong>पावती शेअर करा:</strong> पेमेंट यशस्वी झाल्यानंतर, QR कोडच्या पॉपअपवरच्या उजव्या कोपऱ्यातील क्रॉस (X) चिन्हावर क्लिक करा. तुम्हाला WhatsApp वर शेअर करण्याचा पर्याय लगेच मिळेल.</li>
+            <li><strong>महत्वाचे:</strong> मिळालेली पावती त्वरित WhatsApp वर शेअर करा. ही पावती पाठवणे बंधनकारक आहे, जेणेकरून तुमच्या खात्यात रक्कम त्वरित जमा होईल!</li>
+          </ul>
+          <p>टीप: वरील पद्धतीने कर भरताना काही अडचण आल्यास, कृपया त्वरित ग्रामपंचायत कार्यालयाशी संपर्क साधा.</p>
+        </div>
+      </section>
+    </div>
 
   </main>
+
+  <!-- QR POPUP -->
+  <div class="tax-modal" id="taxModal" aria-hidden="true">
+    <div class="tax-modal-box">
+      <button type="button" class="tax-modal-close" id="taxClose" aria-label="बंद करा">✕</button>
+      <h3 id="taxTitle"></h3>
+      <img id="taxQr" src="" alt="QR कोड">
+      <small>QR कोड स्कॅन करा</small>
+      <a class="tax-wa" href="https://wa.me/91XXXXXXXXXX" target="_blank" rel="noopener">पावती WhatsApp वर शेअर करा</a>
+    </div>
+  </div>
 
   <footer class="site-footer" id="contact">
     <div class="container footer-grid">
       <div class="footer-brand">
         <span class="brand-mark">🏠</span>
         <strong>ग्रामपंचायत रोकडपाडा</strong>
-        <p> 📄 स्थापना: 02 ऑक्टोबर 1959 </p>
+        <p>📄 स्थापना: 02 ऑक्टोबर 1959</p>
         <p>गावाचा विकास, आपली जबाबदारी.</p>
       </div>
       <div>
@@ -314,7 +277,7 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+    <script src="script.js"></script>
   <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>
