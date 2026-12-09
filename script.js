@@ -72,120 +72,81 @@
     })();
 
 /* TAX QR POPUP + WHATSAPP */
-
+/* TAX QR POPUP + WHATSAPP */
 (function () {
-
-  var WA_NUMBER = "918806095533"; // 
-
+  var WA_NUMBER = "91XXXXXXXXXX"; // yahan apna WhatsApp number likho
   var modal = document.getElementById("taxModal");
   var qr = document.getElementById("taxQr");
   var title = document.getElementById("taxTitle");
   var form = document.getElementById("taxForm");
-
   var nameEl = document.getElementById("payName");
   var houseEl = document.getElementById("payHouse");
   var amountEl = document.getElementById("payAmount");
   var dateEl = document.getElementById("payDate");
   var utrEl = document.getElementById("payUtr");
-
   var submitBtn = form.querySelector("button[type=submit]");
 
-  // सर्व माहिती तपासणे
+  function todayStr() {
+    var d = new Date();
+    return d.getFullYear() + "-" +
+      String(d.getMonth() + 1).padStart(2, "0") + "-" +
+      String(d.getDate()).padStart(2, "0");
+  }
+  function niceDate(s) {
+    var p = s.split("-");
+    return p[2] + "/" + p[1] + "/" + p[0];
+  }
   function isValid() {
     return nameEl.value.trim().length >= 3 &&
            houseEl.value.trim().length >= 1 &&
            Number(amountEl.value) >= 1 &&
-           dateEl.value !== "" &&
+           dateEl.value !== "" && dateEl.value <= todayStr() &&
            /^[0-9]{12}$/.test(utrEl.value);
   }
-
-  function check() {
-    submitBtn.disabled = !isValid();
-  }
-
-  // Popup बंद करणे
+  function check() { submitBtn.disabled = !isValid(); }
   function close() {
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
   }
 
-  // Tax Button क्लिक
   document.querySelectorAll(".tax-btn").forEach(function (btn) {
-
     btn.addEventListener("click", function () {
-
       qr.src = btn.dataset.qr;
       title.textContent = btn.dataset.title;
-
       form.reset();
+      dateEl.max = todayStr();
+      dateEl.value = todayStr();
       check();
-
       modal.classList.add("open");
       modal.setAttribute("aria-hidden", "false");
-
     });
-
   });
 
-  // UTR मध्ये फक्त अंक
   utrEl.addEventListener("input", function () {
     utrEl.value = utrEl.value.replace(/\D/g, "");
   });
-
-  // माहिती बदलल्यावर तपासणी
   form.addEventListener("input", check);
   form.addEventListener("change", check);
 
-  // WhatsApp वर पावती पाठवणे
   form.addEventListener("submit", function (e) {
-
     e.preventDefault();
-
     if (!isValid()) return;
-
     var msg =
       "नमस्कार, मी कर भरला आहे.\n\n" +
-
       "कर प्रकार: " + title.textContent + "\n" +
-
       "नाव: " + nameEl.value.trim() + "\n" +
-
       "घर/मिळकत क्र.: " + houseEl.value.trim() + "\n" +
-
       "रक्कम: ₹" + amountEl.value + "\n" +
-
-      "कर भरल्याची तारीख: " + dateEl.value + "\n" +
-
+      "कर भरणा दिनांक: " + niceDate(dateEl.value) + "\n" +
       "UPI Transaction ID: " + utrEl.value + "\n\n" +
-
       "पेमेंटचा स्क्रीनशॉट सोबत पाठवत आहे.";
-
-    window.open(
-      "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg),
-      "_blank"
-    );
-
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
   });
 
-  // Close Button
   document.getElementById("taxClose").addEventListener("click", close);
-
-  // बाहेर क्लिक केल्यास बंद
-  modal.addEventListener("click", function (e) {
-    if (e.target === modal) close();
-  });
-
-  // Escape Key
-  document.addEventListener("keydown", function (e) {
-    if (e.key === "Escape") close();
-  });
-
+  modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
 })();
-var dateHint = document.getElementById("dateHint");
-
-dateEl.addEventListener("change", function () {
-  dateHint.style.display = dateEl.value ? "none" : "block";
-});
     /* LANGUAGE (Google Translate) */
     function googleTranslateElementInit() {
       new google.translate.TranslateElement(
