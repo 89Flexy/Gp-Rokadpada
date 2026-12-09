@@ -159,7 +159,6 @@ html[lang="en"] .notice-list:after{content:"View all →"}
   .main-nav{gap:5px}
   .main-nav a{font-size:12px;padding:8px 7px}
   .service-grid{grid-template-columns:repeat(3,1fr)}
-  .official-grid{grid-template-columns:repeat(4,1fr)}
 }
 @media(max-width:760px){
   .container{width:min(100% - 30px,560px)}
