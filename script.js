@@ -71,27 +71,66 @@
       route();
     })();
 
-    /* TAX QR POPUP */
-    (function () {
-      var modal = document.getElementById("taxModal");
-      var qr = document.getElementById("taxQr");
-      var title = document.getElementById("taxTitle");
-      function close() {
-        modal.classList.remove("open");
-        modal.setAttribute("aria-hidden", "true");
-      }
-      document.querySelectorAll(".tax-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          qr.src = btn.dataset.qr;
-          title.textContent = btn.dataset.title;
-          modal.classList.add("open");
-          modal.setAttribute("aria-hidden", "false");
-        });
-      });
-      document.getElementById("taxClose").addEventListener("click", close);
-      modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
-      document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
-    })();
+/* TAX QR POPUP + WHATSAPP */
+(function () {
+  var WA_NUMBER = "918806095533"; // 
+  var modal = document.getElementById("taxModal");
+  var qr = document.getElementById("taxQr");
+  var title = document.getElementById("taxTitle");
+  var form = document.getElementById("taxForm");
+  var nameEl = document.getElementById("payName");
+  var houseEl = document.getElementById("payHouse");
+  var amountEl = document.getElementById("payAmount");
+  var utrEl = document.getElementById("payUtr");
+  var submitBtn = form.querySelector("button[type=submit]");
+
+  function isValid() {
+    return nameEl.value.trim().length >= 3 &&
+           houseEl.value.trim().length >= 1 &&
+           Number(amountEl.value) >= 1 &&
+           /^[0-9]{12}$/.test(utrEl.value);
+  }
+  function check() { submitBtn.disabled = !isValid(); }
+
+  function close() {
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+  }
+
+  document.querySelectorAll(".tax-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      qr.src = btn.dataset.qr;
+      title.textContent = btn.dataset.title;
+      form.reset();
+      check();
+      modal.classList.add("open");
+      modal.setAttribute("aria-hidden", "false");
+    });
+  });
+
+  utrEl.addEventListener("input", function () {
+    utrEl.value = utrEl.value.replace(/\D/g, "");
+  });
+  form.addEventListener("input", check);
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!isValid()) return;
+    var msg =
+      "नमस्कार, मी कर भरला आहे.\n\n" +
+      "कर प्रकार: " + title.textContent + "\n" +
+      "नाव: " + nameEl.value.trim() + "\n" +
+      "घर/मिळकत क्र.: " + houseEl.value.trim() + "\n" +
+      "रक्कम: ₹" + amountEl.value + "\n" +
+      "UPI Transaction ID: " + utrEl.value + "\n\n" +
+      "पेमेंटचा स्क्रीनशॉट सोबत पाठवत आहे.";
+    window.open("https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg), "_blank");
+  });
+
+  document.getElementById("taxClose").addEventListener("click", close);
+  modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
+})();
 
     /* LANGUAGE (Google Translate) */
     function googleTranslateElementInit() {
