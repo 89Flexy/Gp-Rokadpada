@@ -50,26 +50,22 @@
       startSlider();
     })();
 
-    /* HOME <-> TAX VIEW */
-    (function () {
-      var home = document.getElementById("homeView");
-      var tax = document.getElementById("taxView");
-      function route() {
-        var isTax = location.hash === "#kar-bhara";
-        tax.hidden = !isTax;
-        home.hidden = isTax;
-        if (isTax) {
-          window.scrollTo(0, 0);
-        } else if (location.hash) {
-          try {
-            var el = document.querySelector(location.hash);
-            if (el) el.scrollIntoView();
-          } catch (e) {}
-        }
-      }
-      window.addEventListener("hashchange", route);
-      route();
-    })();
+      /* PAGE ROUTING */
+  const home = document.getElementById("homeView");
+  const tax = document.getElementById("taxView");
+  const certificate = document.getElementById("certificateView");
+  function route() {
+    const hash = location.hash;
+    if (home) home.hidden =
+      hash === "#kar-bhara" || hash === "#dakhale";
+  if (tax) tax.hidden = hash !== "#kar-bhara";
+    if (certificate) certificate.hidden = hash !== "#dakhale";
+    if (hash === "#kar-bhara" || hash === "#dakhale") {
+      window.scrollTo(0, 0);
+    }
+  }
+  window.addEventListener("hashchange", route);
+  route();
 
 /* TAX QR POPUP + WHATSAPP */
 (function () {
@@ -146,6 +142,110 @@
   modal.addEventListener("click", function (e) { if (e.target === modal) close(); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape") close(); });
 })();
+
+// CERTIFICATE DOCUMENT POPUP
+const certificateData = {
+    "जन्म प्रमाणपत्र": [
+        "पालकांचे आधार कार्ड",
+        "रुग्णालयाचा जन्म अहवाल",
+        "आई-वडिलांचा पत्ता पुरावा",
+        "अर्जदाराचा अर्ज"
+    ],
+    "मृत्यू प्रमाणपत्र": [
+        "मृत व्यक्तीचे आधार कार्ड (उपलब्ध असल्यास)",
+        "रुग्णालयाचा मृत्यू अहवाल",
+        "मृत्यूची नोंद / संबंधित पुरावा",
+        "अर्जदाराचे आधार कार्ड",
+        "अर्ज"
+    ],
+    "विवाह प्रमाणपत्र": [
+        "पती-पत्नीचे आधार कार्ड",
+        "वयाचा पुरावा",
+        "पत्त्याचा पुरावा",
+        "विवाहाचे फोटो",
+        "विवाह झाल्याचा पुरावा",
+        "साक्षीदारांचे ओळखपत्र"
+    ],
+    "अधिवास प्रमाणपत्र": [
+        "आधार कार्ड",
+        "रहिवासी पत्त्याचा पुरावा",
+        "जन्मतारखेचा पुरावा",
+        "शाळा सोडल्याचा दाखला (लागू असल्यास)",
+        "अर्ज"
+    ],
+    "नॉन-क्रिमिलियर प्रमाणपत्र": [
+        "आधार कार्ड",
+        "जात प्रमाणपत्र",
+        "उत्पन्नाचा पुरावा",
+        "रहिवासी पुरावा",
+        "रेशन कार्ड",
+        "पालकांचे उत्पन्न प्रमाणपत्र"
+    ],
+    "उत्पन्नाचा दाखला": [
+        "आधार कार्ड",
+        "रेशन कार्ड",
+        "रहिवासी पुरावा",
+        "उत्पन्नाचा पुरावा",
+        "शेती असल्यास 7/12 उतारा",
+        "अर्ज"
+    ],
+    "7/12 उतारा व मिळकत प्रमाणपत्र": [
+        "आधार कार्ड",
+        "जमिनीचा 7/12 उतारा",
+        "8-अ उतारा (लागू असल्यास)",
+        "मिळकत संबंधित कागदपत्रे",
+        "अर्ज"
+    ],
+    "ज्येष्ठ नागरिक प्रमाणपत्र": [
+        "आधार कार्ड",
+        "वयाचा पुरावा",
+        "रेशन कार्ड",
+        "रहिवासी पुरावा",
+        "पासपोर्ट आकाराचा फोटो"
+    ],
+    "रेशन कार्ड": [
+        "कुटुंबातील सदस्यांचे आधार कार्ड",
+        "पत्त्याचा पुरावा",
+        "कुटुंबाचा फोटो",
+        "जुने रेशन कार्ड (असल्यास)",
+        "अर्ज"
+    ]
+};
+function openCertificate(name) {
+
+    const modal = document.getElementById("certificateModal");
+    const title = document.getElementById("certificateTitle");
+    const list = document.getElementById("certificateDocuments");
+    title.textContent = name;
+    list.innerHTML = "";
+    const documents = certificateData[name] || [];
+    documents.forEach(function(doc) {
+        const li = document.createElement("li");
+        const bullet = document.createElement("span");
+        bullet.className = "doc-bullet";
+        bullet.textContent = "*";
+        const text = document.createElement("span");
+        text.textContent = doc;
+        li.appendChild(bullet);
+        li.appendChild(text);
+        list.appendChild(li);
+    });
+    modal.classList.add("open");
+    modal.setAttribute("aria-hidden", "false");
+}
+function closeCertificate() {
+    const modal = document.getElementById("certificateModal");
+    modal.classList.remove("open");
+    modal.setAttribute("aria-hidden", "true");
+}
+// Popup ke bahar click karne par close
+document.getElementById("certificateModal")
+.addEventListener("click", function(e) {
+    if (e.target === this) {
+        closeCertificate();
+  }
+});
+
     /* LANGUAGE (Google Translate) */
     function googleTranslateElementInit() {
       new google.translate.TranslateElement(
