@@ -49,6 +49,63 @@
       slider.addEventListener("mouseleave", startSlider);
       startSlider();
     })();
+    /* GALLERY VIEW MORE */
+    (function () {
+      var btn = document.getElementById("galleryMore");
+      var grid = document.querySelector(".gallery-grid");
+      btn.addEventListener("click", function () {
+        var open = grid.classList.toggle("show-all");
+        btn.textContent = open ? "कमी फोटो पहा ↑" : "अधिक फोटो पहा ↓";
+      });
+    })();
+
+    /* GALLERY LIGHTBOX */
+    (function () {
+      var lb = document.getElementById("lightbox");
+      var lbImg = document.getElementById("lbImg");
+      var lbCount = document.getElementById("lbCount");
+      var grid = document.querySelector(".gallery-grid");
+      var list = [], cur = 0, startX = 0;
+
+      function visibleImages() {
+        return Array.prototype.filter.call(grid.querySelectorAll("img"), function (i) {
+          return i.offsetParent !== null;
+        });
+      }
+      function show(i) {
+        cur = (i + list.length) % list.length;
+        lbImg.src = list[cur].src;
+        lbImg.alt = list[cur].alt;
+        lbCount.textContent = (cur + 1) + " / " + list.length;
+        lb.classList.add("open");
+        lb.setAttribute("aria-hidden", "false");
+      }
+      function close() {
+        lb.classList.remove("open");
+        lb.setAttribute("aria-hidden", "true");
+      }
+
+      grid.addEventListener("click", function (e) {
+        if (e.target.tagName !== "IMG") return;
+        list = visibleImages();
+        show(list.indexOf(e.target));
+      });
+      document.getElementById("lbClose").addEventListener("click", close);
+      document.getElementById("lbPrev").addEventListener("click", function () { show(cur - 1); });
+      document.getElementById("lbNext").addEventListener("click", function () { show(cur + 1); });
+      lb.addEventListener("click", function (e) { if (e.target === lb) close(); });
+      lb.addEventListener("touchstart", function (e) { startX = e.touches[0].clientX; });
+      lb.addEventListener("touchend", function (e) {
+        var dx = e.changedTouches[0].clientX - startX;
+        if (Math.abs(dx) > 50) show(dx < 0 ? cur + 1 : cur - 1);
+      });
+      document.addEventListener("keydown", function (e) {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") close();
+        if (e.key === "ArrowLeft") show(cur - 1);
+        if (e.key === "ArrowRight") show(cur + 1);
+      });
+    })();
 
       /* PAGE ROUTING */
   const home = document.getElementById("homeView");
