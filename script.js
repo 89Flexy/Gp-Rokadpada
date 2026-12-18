@@ -69,7 +69,7 @@
 
 /* TAX QR POPUP + WHATSAPP */
 (function () {
-  var WA_NUMBER = "918806095533"; // 
+  var WA_NUMBER = "919403666866"; // 
   var modal = document.getElementById("taxModal");
   var qr = document.getElementById("taxQr");
   var title = document.getElementById("taxTitle");
