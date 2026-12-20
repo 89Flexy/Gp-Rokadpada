@@ -116,452 +116,64 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 .map-head{background:var(--green);color:#fff;font-weight:800;font-size:17px;padding:7px 15px}
 .map-card iframe{border:0;width:100%;flex:1;min-height:220px;display:block}
 
-  /* GALLERY */
-.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;align-items:start}
-.gallery-grid img{width:100%;height:auto;display:block;border-radius:12px;border:1px solid #e3eae5;box-shadow:0 2px 5px #173d2b12;background:#e8f5e9;cursor:zoom-in}.gallery-grid img.extra{display:none}
+/* GALLERY */
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;align-items:start}
+.gallery-grid img{width:100%;height:auto;display:block;aspect-ratio:4/3;object-fit:contain;background:#eef5f0;border-radius:12px;border:1px solid #e3eae5;box-shadow:0 2px 5px #173d2b12;cursor:zoom-in}
+.gallery-grid img.extra{display:none}
 .gallery-grid.show-all img.extra{display:block}
 .gallery-more{text-align:center;margin-top:16px}
 .gallery-more button{border:0;background:var(--green);color:#fff;padding:9px 22px;border-radius:30px;font-family:inherit;font-size:14px;font-weight:700;cursor:pointer;box-shadow:0 6px 16px #14583d22}
 
-/* LIGHTBOX */
-.lightbox{position:fixed;inset:0;background:rgba(0,0,0,.92);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
-.lightbox.open{display:flex}
-.lightbox img{max-width:92vw;max-height:82vh;border-radius:6px;box-shadow:0 10px 40px #000}
-.lb-count{position:absolute;top:22px;left:20px;color:#fff;font:600 14px Inter,sans-serif;opacity:.85}
-.lb-close,.lb-nav{position:absolute;border:0;background:transparent;color:#fff;cursor:pointer;line-height:1;opacity:.8}
-.lb-close:hover,.lb-nav:hover{opacity:1}
-.lb-close{top:14px;right:16px;font-size:26px;width:44px;height:44px}
-.lb-nav{top:50%;transform:translateY(-50%);font-size:48px;width:50px;height:70px}
-.lb-prev{left:6px}
-.lb-next{right:6px}
-  .gallery-grid{gap:8px}
-.gallery-grid img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#eef5f0;border-radius:12px;border:1px solid #e3eae5;box-shadow:0 2px 5px #173d2b12;cursor:zoom-in}
+/* CERTIFICATE PAGE */
+.certificate-section{padding:30px 0 40px;min-height:500px;background:#fff}
+.certificate-heading{text-align:center;margin-bottom:28px}
+.certificate-heading h2{color:#075333;font-size:28px;font-weight:800;margin:5px 0}
+.certificate-heading p{color:#222;font-size:13px;margin:0}
+.certificate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.certificate-card{display:flex;flex-direction:column;align-items:flex-start;min-height:190px;padding:18px 16px;background:#fff;border:1px solid #e5e5e5;border-radius:13px;box-shadow:0 2px 8px #0000000c;transition:.25s ease}
+.certificate-card:hover{transform:translateY(-3px);border-color:#16834c;box-shadow:0 6px 15px #00000012}
+.certificate-icon{display:grid;place-items:center;width:43px;height:43px;margin-bottom:10px;background:#f0f5f1;border-radius:11px;font-size:25px}
+.certificate-card h3{color:#222;font-size:15px;font-weight:800;margin:0 0 7px}
+.certificate-card p{color:#222;font-size:12px;line-height:1.7;margin:0 0 14px}
+.certificate-btn{align-self:flex-end;margin-top:auto;padding:8px 17px;background:#075333;color:#fff;border:0;border-radius:8px;font-family:inherit;font-size:12px;font-weight:700;cursor:pointer;transition:.2s ease}
+.certificate-btn:hover{background:#16834c}
 
-
-/* CERTIFICATE SECTION */
-
-.certificate-section {
-    padding: 30px 0 40px;
-    min-height: 500px;
-    background: #ffffff;
-}
-
-/* TOP MAIN HEADING - GREEN */
-
-.certificate-heading {
-    text-align: center;
-    margin-bottom: 28px;
-}
-
-.certificate-heading span {
-    color: #075333;
-    font-size: 13px;
-    font-weight: 800;
-}
-
-.certificate-heading h2 {
-    color: #075333;
-    font-size: 28px;
-    font-weight: 800;
-    margin: 5px 0;
-}
-
-.certificate-heading p {
-    color: #222222;
-    font-size: 13px;
-    margin: 0;
-}
-
-/* CERTIFICATE GRID */
-
-.certificate-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
-}
-
-/* CERTIFICATE CARDS */
-
-.certificate-card {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    min-height: 190px;
-    padding: 18px 16px;
-    background: #ffffff;
-    border: 1px solid #e5e5e5;
-    border-radius: 13px;
-    box-shadow: 0 2px 8px #0000000c;
-    transition: 0.25s ease;
-}
-
-.certificate-card:hover {
-    transform: translateY(-3px);
-    border-color: #16834c;
-    box-shadow: 0 6px 15px #00000012;
-}
-
-/* ICON */
-
-.certificate-icon {
-    display: grid;
-    place-items: center;
-    width: 43px;
-    height: 43px;
-    margin-bottom: 10px;
-    background: #f0f5f1;
-    border-radius: 11px;
-    font-size: 25px;
-}
-
-/* CARD TEXT - BLACK */
-
-.certificate-card h3 {
-    color: #222222;
-    font-size: 15px;
-    font-weight: 800;
-    margin: 0 0 7px;
-}
-
-.certificate-card p {
-    color: #222222;
-    font-size: 12px;
-    line-height: 1.7;
-    margin: 0 0 14px;
-}
-
-/* BUTTON - GREEN */
-
-.certificate-btn {
-    align-self: flex-end;
-    margin-top: auto;
-    padding: 8px 17px;
-    background: #075333;
-    color: #ffffff;
-    border: 0;
-    border-radius: 8px;
-    font-family: inherit;
-    font-size: 12px;
-    font-weight: 700;
-    cursor: pointer;
-    transition: 0.2s ease;
-}
-
-.certificate-btn:hover {
-    background: #16834c;
-}
-
-/* IMPORTANT NOTE - ORANGE */
-
-.certificate-note {
-    margin-top: 22px;
-    padding: 15px 18px;
-    background: #fff8ef;
-    border: 1px solid #f3d9b5;
-    border-left: 4px solid #e58a22;
-    border-radius: 9px;
-}
-
-.certificate-note strong {
-    color: #222222;
-    font-size: 14px;
-}
-
-.certificate-note p {
-    color: #222222;
-    font-size: 12px;
-    line-height: 1.7;
-    margin: 5px 0 0;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 760px) {
-    .certificate-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px;
-    }
-
-    .certificate-card {
-        min-height: 185px;
-        padding: 13px 10px;
-    }
-
-    .certificate-card h3 {
-        font-size: 12px;
-    }
-
-    .certificate-card p {
-        font-size: 10px;
-    }
-
-    .certificate-btn {
-        padding: 7px 11px;
-        font-size: 10px;
-    }
-
-    .certificate-heading h2 {
-        font-size: 23px;
-    }
-}
-
-@media (max-width: 390px) {
-    .certificate-grid {
-        gap: 8px;
-    }
-}
-
-/* PREMIUM CERTIFICATE POPUP */
-
-.certificate-modal {
-    position: fixed;
-    inset: 0;
-    background: rgba(10, 25, 16, 0.65);
-    backdrop-filter: blur(4px);
-    display: none;
-    align-items: center;
-    justify-content: center;
-    z-index: 9999;
-    padding: 18px;
-}
-.certificate-modal.open {
-    display: flex;
-}
-.certificate-modal-box {
-    background: #ffffff;
-    width: 100%;
-    max-width: 420px;
-    max-height: 82vh;
-    overflow-y: auto;
-    border-radius: 18px;
-    padding: 25px 22px;
-    position: relative;
-    box-shadow: 0 18px 55px rgba(0,0,0,0.20);
-    animation: certificatePopup .25s ease;
-}
-@keyframes certificatePopup {
-    from {
-        opacity: 0;
-        transform: translateY(15px) scale(.97);
-    }
-    to {
-        opacity: 1;
-        transform: translateY(0) scale(1);
-    }
-}
-.certificate-modal-box h2 {
-    color: #075333;
-    font-size: 21px;
-    font-weight: 800;
-    margin: 0 40px 8px 0;
-    line-height: 1.5;
-}
-
-.certificate-modal-box > p {
-    color: #718078;
-    font-size: 13px;
-    margin: 0 0 17px;
-}
-
-.certificate-modal-box h2::after {
-    content: "";
-    display: block;
-    width: 48px;
-    height: 3px;
-    background: #16834c;
-    border-radius: 5px;
-    margin-top: 9px;
-}
-
-.certificate-close {
-    position: absolute;
-    top: 16px;
-    right: 16px;
-    border: none;
-    background: #eaf5ee;
-    color: #075333;
-    font-size: 19px;
-    font-weight: 700;
-    width: 36px;
-    height: 36px;
-    border-radius: 50%;
-    cursor: pointer;
-    transition: .2s;
-}
-
-.certificate-close:hover {
-    background: #075333;
-    color: #fff;
-    transform: rotate(90deg);
-}
-
-
-
-.certificate-doc-list {
-    list-style: none;
-    padding: 0;
-    margin: 0;
-    text-align: left;
-}
-
-.certificate-doc-list li {
-    display: flex;
-    align-items: flex-start;
-    justify-content: flex-start;
-    gap: 10px;
-    padding: 12px 10px;
-    border-bottom: 1px solid #edf1ee;
-    font-size: 14px;
-    font-weight: 700;
-    line-height: 1.6;
-    color: #111111;
-    text-align: left;
-}
-
-.certificate-doc-list li .doc-bullet {
-    color: #dc2626;
-    font-size: 17px;
-    font-weight: 900;
-    line-height: 1.6;
-    flex-shrink: 0;
-}
-
-.certificate-modal-box {
-    text-align: left;
-}
-
-
-
-@media(max-width:390px) {
-    .certificate-modal-box {
-        padding: 21px 16px;
-        border-radius: 15px;
-    }
-
-    .certificate-modal-box h2 {
-        font-size: 18px;
-    }
-
-    .certificate-doc-list li {
-        font-size: 13px;
-    }
-}
+/* CERTIFICATE POPUP */
+.certificate-modal{position:fixed;inset:0;background:rgba(10,25,16,.65);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;z-index:9999;padding:18px}
+.certificate-modal.open{display:flex}
+.certificate-modal-box{background:#fff;width:100%;max-width:420px;max-height:82vh;overflow-y:auto;border-radius:18px;padding:25px 22px;position:relative;text-align:left;box-shadow:0 18px 55px rgba(0,0,0,.2);animation:certificatePopup .25s ease}
+@keyframes certificatePopup{from{opacity:0;transform:translateY(15px) scale(.97)}to{opacity:1;transform:translateY(0) scale(1)}}
+.certificate-modal-box h2{color:#075333;font-size:21px;font-weight:800;margin:0 40px 8px 0;line-height:1.5}
+.certificate-modal-box h2::after{content:"";display:block;width:48px;height:3px;background:#16834c;border-radius:5px;margin-top:9px}
+.certificate-modal-box>p{color:#718078;font-size:13px;margin:0 0 17px}
+.certificate-close{position:absolute;top:16px;right:16px;border:none;background:#eaf5ee;color:#075333;font-size:19px;font-weight:700;width:36px;height:36px;border-radius:50%;cursor:pointer;transition:.2s}
+.certificate-close:hover{background:#075333;color:#fff;transform:rotate(90deg)}
+.certificate-doc-list{list-style:none;padding:0;margin:0;text-align:left}
+.certificate-doc-list li{display:flex;align-items:flex-start;justify-content:flex-start;gap:10px;padding:12px 10px;border-bottom:1px solid #edf1ee;font-size:14px;font-weight:700;line-height:1.6;color:#111;text-align:left}
+.certificate-doc-list li .doc-bullet{color:#dc2626;font-size:17px;font-weight:900;line-height:1.6;flex-shrink:0}
 
 /* TAX PAGE */
 .tax-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;max-width:900px;margin:0 auto}
 .tax-card{border:1px solid var(--line);border-radius:14px;padding:18px;background:#fff;box-shadow:0 2px 6px #173d2b12;display:flex;flex-direction:column;align-items:flex-start;gap:6px}
-.tax-icon{font-size:26px}
+.tax-icon{width:72px;height:72px;border-radius:16px;display:flex;align-items:center;justify-content:center;margin-bottom:12px;font-size:26px}
 .tax-card h3{margin:0;font-size:20px;color:#171e19}
 .tax-card p{margin:0 0 10px;font-size:13px;color:var(--muted)}
 .tax-btn{margin-top:auto;border:0;background:var(--green);color:#fff;padding:8px 18px;border-radius:8px;font-family:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .tax-btn:hover{background:var(--green2)}
-.tax-info h3{margin:0 0 10px;color:var(--green);font-size:18px}
 .tax-warn{text-align:center;color:#c0262d;font-size:13px;margin:14px 0 20px}
 .tax-info{max-width:900px;margin:0 auto;background:#fff8ef;border:1px solid #f3d9b5;border-left:4px solid var(--orange);border-radius:10px;padding:16px 20px}
 .tax-info h3{margin:0 0 10px;color:#d56a00;font-size:18px}
 .tax-info ul{margin:0 0 10px;padding-left:18px;font-size:13px;line-height:1.7}
 .tax-info p{margin:0;font-size:13px}
-.tax-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
-.tax-modal.open{display:flex}
-.tax-modal-box{position:relative;background:#fff;border-radius:14px;padding:22px 20px 20px;max-width:340px;width:100%;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
+
+/* TAX POPUP */
+.tax-modal{position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;z-index:100;padding:20px;opacity:0;visibility:hidden;pointer-events:none;transition:opacity .35s ease,visibility .35s ease}
+.tax-modal.open{opacity:1;visibility:visible;pointer-events:auto}
+.tax-modal-box{position:relative;background:#fff;border-radius:14px;padding:22px 20px 20px;max-width:360px;width:100%;max-height:92vh;overflow-y:auto;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px;transform:scale(.85) translateY(25px);opacity:0;transition:transform .4s cubic-bezier(.16,1,.3,1),opacity .3s ease}
+.tax-modal.open .tax-modal-box{transform:scale(1) translateY(0);opacity:1}
 .tax-modal-box h3{margin:0;color:var(--green);font-size:20px}
 .tax-modal-box img{width:100%;max-width:240px;aspect-ratio:1;object-fit:contain;border:1px solid var(--line);border-radius:10px;padding:8px}
 .tax-modal-box small{color:var(--muted);font-size:12px}
-.tax-modal-close{position:absolute;top:8px;right:10px;border:0;background:transparent;font-size:22px;cursor:pointer;color:#333}
-.tax-wa{background:#25d366;color:#fff;padding:9px 18px;border-radius:30px;font-size:14px;font-weight:700}
-.tax-modal-box{max-height:92vh;overflow-y:auto}
-.tax-form{width:100%;display:flex;flex-direction:column;gap:8px;margin-top:4px}
-.tax-form input{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:14px}
-.tax-form input:focus{outline:2px solid var(--green2);border-color:transparent}
-.tax-form button.tax-wa{border:0;cursor:pointer;font-family:inherit}
-.tax-must{margin:0;padding:8px 10px;background:#fff1f1;border:1px solid #f0b4b4;border-radius:8px;color:#b3211f;font-size:13px;font-weight:700;line-height:1.5}
-.tax-req{color:#b3211f;font-size:11px;text-align:left}
-.tax-form button.tax-wa:disabled{background:#b5c4bb;cursor:not-allowed}
-.tax-icon {
-    width: 72px;
-    height: 72px;
-    border-radius: 16px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    margin-bottom: 12px;
-}
-
-/* TAX POPUP */
-/* Smooth Tax Popup Animation */
-.tax-modal {
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.35s ease, visibility 0.35s ease;
-}
-
-.tax-modal.open {
-    display: flex;
-    opacity: 1;
-    visibility: visible;
-}
-
-.tax-modal-box {
-    transform: scale(0.88) translateY(20px);
-    opacity: 0;
-    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
-                opacity 0.35s ease;
-}
-
-.tax-modal.open .tax-modal-box {
-    transform: scale(1) translateY(0);
-    opacity: 1;
-}
-.tax-modal {
-    position: fixed;
-    inset: 0;
-    background: rgba(0,0,0,0.7);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    z-index: 100;
-    padding: 20px;
-
-    opacity: 0;
-    visibility: hidden;
-    pointer-events: none;
-
-    transition: opacity 0.35s ease, visibility 0.35s ease;
-}
-
-.tax-modal.open {
-    opacity: 1;
-    visibility: visible;
-    pointer-events: auto;
-}
-
-.tax-modal-box {
-    position: relative;
-    background: #fff;
-    border-radius: 14px;
-    padding: 22px 20px 20px;
-    max-width: 360px;
-    width: 100%;
-    max-height: 92vh;
-    overflow-y: auto;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 8px;
-
-    transform: scale(0.85) translateY(25px);
-    opacity: 0;
-
-    transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
-                opacity 0.3s ease;
-}
-
-.tax-modal.open .tax-modal-box {
-    transform: scale(1) translateY(0);
-    opacity: 1;
-}.tax-modal-box h3{margin:0;color:var(--green);font-size:20px}
-.tax-modal-box img{width:100%;max-width:240px;aspect-ratio:1;object-fit:contain;border:1px solid var(--line);border-radius:10px;padding:8px}
 .tax-modal-close{position:absolute;top:8px;right:10px;border:0;background:transparent;font-size:22px;cursor:pointer;color:#333}
 .tax-must{margin:0;padding:8px 10px;background:#fff1f1;border:1px solid #f0b4b4;border-radius:8px;color:#b3211f;font-size:13px;font-weight:700;line-height:1.5}
 .tax-form{width:100%;display:flex;flex-direction:column;gap:8px;margin-top:4px}
@@ -572,7 +184,6 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 .tax-req{color:#b3211f;font-size:11px;text-align:left}
 .tax-wa{background:#25d366;color:#fff;padding:10px 18px;border-radius:30px;font-size:14px;font-weight:700;border:0;cursor:pointer;font-family:inherit}
 .tax-form button.tax-wa:disabled{background:#b5c4bb;cursor:not-allowed}
-
 
 /* FOOTER */
 .site-footer{background:#06492e;color:#e8f3eb;padding-top:18px;margin-top:0;border-bottom:7px solid #147343}
@@ -631,6 +242,12 @@ html[lang="en"] .notice-list:after{content:"View all →"}
   .notice-layout{grid-template-columns:1fr}
   .notice-list:before{font-size:14px}
   .map-card{min-height:280px}
+  .certificate-heading h2{font-size:23px}
+  .certificate-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .certificate-card{min-height:185px;padding:13px 10px}
+  .certificate-card h3{font-size:12px}
+  .certificate-card p{font-size:10px}
+  .certificate-btn{padding:7px 11px;font-size:10px}
   .tax-grid{grid-template-columns:1fr}
   .footer-grid{grid-template-columns:1fr 1fr;gap:18px}
   .footer-brand{grid-column:1/-1;border:0}
@@ -639,6 +256,10 @@ html[lang="en"] .notice-list:after{content:"View all →"}
 }
 @media(max-width:390px){
   .hero h1{font-size:30px}
+  .certificate-grid{gap:8px}
+  .certificate-modal-box{padding:21px 16px;border-radius:15px}
+  .certificate-modal-box h2{font-size:18px}
+  .certificate-doc-list li{font-size:13px}
   .footer-grid{grid-template-columns:1fr}
   .footer-brand{grid-column:auto}
 }
